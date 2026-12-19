@@ -1,0 +1,35 @@
+   200 ta  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt
+  2802 ta  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt
+  2000 ta  https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt
+  3971 ta  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt
+  3673 ta  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/vmess.txt
+  4102 ta  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/ss.txt
+  1283 ta  https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/shadowsocks.txt
+  6049 ta  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/vless.txt
+   552 ta  https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/trojan.txt
+   195 ta  https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt
+jami noyob: 10247
+xray qabul qildi: 2296
+sinaldi 200/2296, ishlaydi: 53
+sinaldi 400/2296, ishlaydi: 117
+sinaldi 600/2296, ishlaydi: 173
+sinaldi 800/2296, ishlaydi: 239
+sinaldi 1000/2296, ishlaydi: 297
+sinaldi 1200/2296, ishlaydi: 351
+sinaldi 1400/2296, ishlaydi: 402
+sinaldi 1600/2296, ishlaydi: 453
+sinaldi 1800/2296, ishlaydi: 508
+sinaldi 2000/2296, ishlaydi: 572
+sinaldi 2200/2296, ishlaydi: 626
+sinaldi 2296/2296, ishlaydi: 655
+tayyor: 40 ta server (371 s)
+  vmess       tcp      122 ms 111406 kbit/s
+  vless       tcp      125 ms  86018 kbit/s
+  shadowsocks tcp      143 ms 115956 kbit/s
+  vmess       tcp      147 ms 123440 kbit/s
+  vless       tcp      149 ms  93867 kbit/s
+  vless       tcp      150 ms 117983 kbit/s
+  vmess       tcp      151 ms 118834 kbit/s
+  vmess       tcp      151 ms 102085 kbit/s
+  vmess       tcp      153 ms  72768 kbit/s
+  vless       tcp      156 ms 113824 kbit/s
